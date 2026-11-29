@@ -2,8 +2,8 @@
   <img
     width="1672"
     height="941"
-    alt="APIBrasil - API's profissionais"
-    src="https://github.com/user-attachments/assets/2ae969af-0807-4cf0-9df8-7f765f446937"
+    alt="APIBrasil - 642 API's em uma única plataforma"
+    src="https://github.com/user-attachments/assets/458d04b5-0651-4bc4-a18f-179de0df9e5d"
   />
 </p>
 
@@ -23,7 +23,7 @@
 
 ## Sobre a APIBrasil
 
-A **APIBrasil** oferece mais de 169 serviços de API em uma única plataforma.
+A **APIBrasil** oferece 642 serviços de API em uma única plataforma.
 Integre recursos de WhatsApp, consultas de CPF e CNPJ, dados veiculares, geolocalização, rastreamento de encomendas, clima, CEP, feriados e muito mais.
 Nossa plataforma foi desenvolvida para empresas e desenvolvedores que precisam de integrações rápidas, seguras e escaláveis.
 
@@ -69,7 +69,7 @@ Nossa plataforma foi desenvolvida para empresas e desenvolvedores que precisam d
 * Consulta de CEP com dados do IBGE
 * Cálculo de distância entre CEPs
 
-> Mais de 169 API's profissionais disponíveis em uma única plataforma.
+> 642 API's profissionais disponíveis em uma única plataforma.
 
 ---
 
