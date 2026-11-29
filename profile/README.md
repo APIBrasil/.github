@@ -3,7 +3,7 @@
     width="1672"
     height="941"
     alt="APIBrasil - 642 API's em uma única plataforma"
-    src="https://github.com/user-attachments/assets/458d04b5-0651-4bc4-a18f-179de0df9e5d"
+    src="https://raw.githubusercontent.com/APIBrasil/.github/main/profile/capa-apibrasil.svg"
   />
 </p>
 
